@@ -1,0 +1,18 @@
+[project]
+name = "projetos-de-fortuna"
+version = "0.1.0"
+description = "Agentes autônomos para os projetos de fortuna, construídos sobre o OpenHands Software Agent SDK."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openhands-sdk>=1.0.0",
+    "openhands-tools>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
