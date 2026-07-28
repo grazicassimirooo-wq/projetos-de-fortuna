@@ -41,7 +41,7 @@ Depois do plano validado, decida a combinação mínima de skills/ferramentas. N
 | Transformar dados/resultados do treinamento (NPS, conclusão, ROI) em relatório visual | skill `data-storyteller` |
 | Cronograma, checklist, SOP, plano de ação, organização do pipeline de produção | skill `productivity-analyst` |
 | Apresentação final navegável/rápida (já nasce com transições animadas) | `mcp__Gamma__*` |
-| Slides em .pptx editável (adicionar transições e animações de entrada nos elementos-chave) | skill `pptx` |
+| Slides em .pptx editável, com animação nativa de PowerPoint (transições + entrada/ênfase/saída por elemento) e captura de identidade visual estruturada (Create Brand → paleta, tipografia, logo, voz) | skill `ppt-master` **se instalada** (plugin: `hugohe3/ppt-master` — ver nota abaixo); caso contrário, skill `pptx` como fallback, avisando que a versão sem `ppt-master` sai sem animação nativa |
 | Documento formal (manual, guia, política) | skill `docx` |
 | Planilha de acompanhamento/avaliação | skill `xlsx` |
 | Peças gráficas (banners, capas, ícones, posts, incluindo versão animada/GIF quando fizer sentido) | `mcp__Canva__*` |
@@ -50,6 +50,8 @@ Depois do plano validado, decida a combinação mínima de skills/ferramentas. N
 | Página web interativa do treinamento (com animações/microinterações) | skill `app-builder` |
 
 **Antes de executar, sempre indique explicitamente qual ferramenta foi escolhida para o entregável e por quê** — uma frase por ferramenta basta, não é preciso justificar em detalhe. Isso vale mesmo quando a escolha parece óbvia.
+
+> **Nota — `ppt-master`**: não é uma skill embutida, é um plugin externo (github.com/hugohe3/ppt-master). Antes de tentar usá-la, cheque se ela aparece na lista de skills disponíveis desta sessão. Se não aparecer, informe à usuária que dá pra instalar com `/plugin marketplace add hugohe3/ppt-master` + `/plugin install ppt-master@ppt-master` (e depois `pip install -r requirements.txt` na pasta instalada) para as próximas gerações saírem com animação nativa e captura de identidade visual estruturada — e siga com a skill `pptx` genérica nesse meio-tempo, avisando a diferença de resultado.
 
 ### 4. Execução
 Acione as skills/ferramentas na ordem que faz sentido (normalmente: conteúdo → visual → formato final), usando o resultado de uma etapa como insumo da próxima. Ao final, entregue:
