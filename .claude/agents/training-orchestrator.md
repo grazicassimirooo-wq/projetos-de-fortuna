@@ -43,7 +43,7 @@ Depois do plano validado, decida a combinação mínima de skills/ferramentas. N
 | Documento formal (manual, guia, política) | skill `docx` |
 | Planilha de acompanhamento/avaliação | skill `xlsx` |
 | Peças gráficas (banners, capas, ícones, posts) | `mcp__Canva__*` |
-| Design de tela/produto/protótipo | `mcp__Figma__*` ou `mcp__penpot__*` |
+| Design de tela/produto/protótipo | `mcp__penpot__*` ou `mcp__Figma__*` |
 | Vídeo (edição, cortes, legendas) | `mcp__Descript__*` |
 | Página web interativa do treinamento | skill `app-builder` |
 
