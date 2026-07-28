@@ -1,5 +1,13 @@
 # Gerador de Fórmulas de Animação — ppt-master
 
+> ⚠️ **Como usar:** este app só gera fórmula dentro de uma conversa ativa no
+> claude.ai, onde o Claude renderiza o artifact e a capacidade de IA
+> (`window.claude.complete`) fica disponível. Abrir o link publicado
+> standalone (`claude.ai/code/artifact/...`) ou o arquivo
+> `dist/formula-animacao.html` fora do chat resulta no erro "capacidade de
+> IA não está disponível" — não é um bug, é uma limitação da API. Peça ao
+> Claude para exibir este artifact na conversa antes de usar.
+
 Página interativa (Claude Artifact) que traduz uma descrição em português —
 um objetivo comunicacional, uma referência visual ou algo vago como "tá muito
 parado" — em uma fórmula de animação estruturada para o skill

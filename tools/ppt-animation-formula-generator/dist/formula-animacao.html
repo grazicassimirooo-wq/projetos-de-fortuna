@@ -1222,7 +1222,7 @@ SCHEMA_TEXT
     if (!hadWindowApi) {
       setLoading(false);
       state.status = "error";
-      state.errorMessage = "A capacidade de IA do Artifact não está disponível neste momento. Recarregue a página ou tente novamente em instantes.";
+      state.errorMessage = "A capacidade de IA do Artifact só existe dentro de uma conversa ativa no claude.ai. Se você abriu esta página pelo link publicado (claude.ai/code/artifact/... ou um HTML baixado), ela não vai funcionar — peça ao Claude para reabrir este artifact dentro do chat e gere a fórmula por lá.";
       renderError(state.errorMessage);
       return;
     }
