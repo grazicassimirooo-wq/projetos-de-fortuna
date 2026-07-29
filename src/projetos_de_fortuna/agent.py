@@ -16,7 +16,7 @@ from dotenv import load_dotenv
 from pydantic import SecretStr
 
 from openhands.sdk import LLM, Agent, AgentContext, Conversation, Tool
-from openhands.sdk.context import Skill
+from openhands.sdk.context import KeywordTrigger, Skill
 from openhands.tools.file_editor import FileEditorTool
 from openhands.tools.task_tracker import TaskTrackerTool
 from openhands.tools.terminal import TerminalTool
@@ -32,6 +32,18 @@ def _load_repo_skill() -> Skill:
         content=repo_skill_path.read_text(encoding="utf-8"),
         source=str(repo_skill_path),
         trigger=None,  # sempre ativa
+    )
+
+
+def _load_threejs_skill() -> Skill:
+    threejs_skill_path = REPO_ROOT / "skills" / "threejs.md"
+    return Skill(
+        name="threejs.md",
+        content=threejs_skill_path.read_text(encoding="utf-8"),
+        source=str(threejs_skill_path),
+        trigger=KeywordTrigger(
+            keywords=["three.js", "threejs", "webgl", "3d", "modelo 3d", "cena 3d"]
+        ),
     )
 
 
@@ -52,7 +64,7 @@ def build_agent() -> Agent:
         api_key=SecretStr(api_key),
     )
 
-    agent_context = AgentContext(skills=[_load_repo_skill()])
+    agent_context = AgentContext(skills=[_load_repo_skill(), _load_threejs_skill()])
 
     return Agent(
         llm=llm,
